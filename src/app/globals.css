@@ -1,3 +1,49 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* DESIGN.md colours, as RGB triplets for Tailwind's alpha support. */
+:root {
+  --paper: 246 240 228;
+  --card: 237 228 211;
+  --ink: 59 47 42;
+  --ink-soft: 110 95 85;
+  --accent: 184 90 51;
+  --on-accent: 255 251 243;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: 30 26 23;
+    --card: 42 36 32;
+    --ink: 241 232 217;
+    --ink-soft: 179 165 149;
+    --accent: 224 138 94;
+    --on-accent: 30 26 23;
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  :focus-visible {
+    outline: 3px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: rgb(var(--accent) / 0.25);
+  }
+}
