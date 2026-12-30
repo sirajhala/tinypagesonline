@@ -294,7 +294,7 @@ export default function Home() {
         <Section id="faq" kicker="Questions" title="Good to know">
           <div className="max-w-3xl space-y-3">
             {[
-              ["Is Tiny Pages free?", "Yes. There's no subscription, no ads and nothing to unlock."],
+              ["Is Tiny Pages free?", "Yes. It's free to use, with no subscription and no ads."],
               [
                 "When can I download it?",
                 "Tiny Pages is in testing on Google Play right now. Use “Email me when it launches” and you'll hear the day it's available.",
