@@ -26,6 +26,9 @@ export const metadata: Metadata = {
     siteName: "Tiny Pages",
   },
   twitter: { card: "summary_large_image", title: "Tiny Pages: one line a day", description },
+  // Proves to Google Search Console that this site is ours. Keep it: removing
+  // it can undo the verification.
+  verification: { google: "WXUg1eysAJkntjeqaL4KZsgOIPD4pEBNjw86dq-MTfo" },
 };
 
 export const viewport: Viewport = {
